@@ -1,6 +1,6 @@
 {
   "name": "normativa-tributaria",
-  "version": "0.3.128",
+  "version": "0.3.129",
   "description": "Cómo el SII ha resuelto casos tributarios en Chile: oficios, circulares y resoluciones con su cita literal, su vigencia declarada y sus límites.",
   "author": {
     "name": "MindTheContext"
@@ -20,5 +20,7 @@
   "homepage": "https://github.com/mindthecontext/plugin-normativa-tributaria",
   "license": "Apache-2.0",
   "privacyPolicyUrl": "https://mindthecontext.ai/privacidad",
+  "documentationUrl": "https://github.com/mindthecontext/plugin-normativa-tributaria#readme",
+  "supportUrl": "https://github.com/mindthecontext/plugin-normativa-tributaria/issues",
   "mcpServers": "./.mcp.json"
 }

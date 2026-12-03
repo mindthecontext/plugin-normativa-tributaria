@@ -4,9 +4,17 @@
 
 Qué cambia para quien usa este saber, versión por versión. Lo que corre de verdad el servicio lo dice su herramienta `ver_cambios`; esto es la copia del paquete.
 
+## v0.3.129 · 2026-12-03
+
+El repositorio público del plugin pasa a tener una página de verdad —qué resuelve el saber, cómo se conecta, las dieciséis herramientas, las reglas que cumple cada respuesta y lo que NO cubre— donde antes sólo había un aviso de que el paquete se genera solo. Dice también, por primera vez en un sitio público, qué se guarda cuando das tu impresión de una respuesta: quince herramientas sólo leen y una escribe. Los datos y las respuestas no cambian.
+
+- Herramientas: `buscar`, `buscar_dato_periodico`, `buscar_en_texto`, `buscar_instrumento`, `buscar_jurisprudencia`, `buscar_por_ancla`, `buscar_por_situacion`, `buscar_por_tema`, `listar_cobertura`, `obtener_criterios`, `preguntas_abiertas`, `registrar_impresion`, `ver_articulo`, `ver_cambios`, `ver_celda`, `ver_documento`
+- Skills: `empezar-aqui`, `resolver-un-caso`
+- Datos: sin manifiesto
+
 ## v0.3.128 · 2026-12-03
 
-Añade 1 documento que el SII publicó desde la versión anterior (la circular 46 de 2026) y completa el texto de 4 documentos que ya estaban en el corpus sin él: hasta ahora se encontraban por su materia y sus artículos, y desde esta versión se pueden citar literalmente.
+Añade 1 documento que el SII publicó desde la versión anterior (la circular 46 de 2026, sobre la exención transitoria de IVA a la venta de viviendas nuevas de la Ley 21.850), lista 1 documento más que entra al catálogo sin texto que citar (la circular 45 de 2026, sobre la exención del impuesto territorial a los mayores de 65 años: el SII la lista en su índice y la dirección que publica devuelve 404): se encuentra por su materia y sus artículos, pero no se puede citar literalmente. Y completa el texto de 4 sentencias que ya estaban en el corpus sin él: hasta ahora se encontraban por su materia y sus artículos, y desde esta versión se pueden citar literalmente.
 
 - Herramientas: `buscar`, `buscar_dato_periodico`, `buscar_en_texto`, `buscar_instrumento`, `buscar_jurisprudencia`, `buscar_por_ancla`, `buscar_por_situacion`, `buscar_por_tema`, `listar_cobertura`, `obtener_criterios`, `preguntas_abiertas`, `registrar_impresion`, `ver_articulo`, `ver_cambios`, `ver_celda`, `ver_documento`
 - Skills: `empezar-aqui`, `resolver-un-caso`
