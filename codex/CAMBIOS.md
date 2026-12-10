@@ -4,6 +4,14 @@
 
 Qué cambia para quien usa este saber, versión por versión. Lo que corre de verdad el servicio lo dice su herramienta `ver_cambios`; esto es la copia del paquete.
 
+## v0.3.132 · 2026-12-06
+
+Añade 6 documentos y 4 sentencias de tribunales que el SII publicó desde la versión anterior, incorpora la corrección que el SII hizo a la resolución 154 de 2026 sin anunciarla (el texto que el saber cita de ese documento es ahora el que el Servicio publica hoy) y deja de servir el texto de la resolución 168 de 2026 porque el SII reemplazó su PDF por un escaneo sin capa de texto: se apartó el texto anterior y el documento queda servido sin texto, pendiente de recuperarlo por OCR.
+
+- Herramientas: `buscar`, `buscar_dato_periodico`, `buscar_en_texto`, `buscar_instrumento`, `buscar_jurisprudencia`, `buscar_por_ancla`, `buscar_por_situacion`, `buscar_por_tema`, `listar_cobertura`, `obtener_criterios`, `preguntas_abiertas`, `registrar_impresion`, `ver_articulo`, `ver_cambios`, `ver_celda`, `ver_documento`
+- Skills: `empezar-aqui`, `resolver-un-caso`
+- Datos: sin manifiesto
+
 ## v0.3.131 · 2026-12-04
 
 Añade 1 documento que el SII publicó desde la versión anterior (la resolución 170 de 2026) y completa el texto de 1 documento que ya estaba en el corpus sin él (la circular 45 de 2026): hasta ahora se encontraba por su materia y sus artículos, y desde esta versión se puede citar literalmente.
