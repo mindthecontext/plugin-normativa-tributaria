@@ -4,6 +4,14 @@
 
 Qué cambia para quien usa este saber, versión por versión. Lo que corre de verdad el servicio lo dice su herramienta `ver_cambios`; esto es la copia del paquete.
 
+## v0.3.134 · 2026-12-12
+
+Añade 1 documento que el SII publicó desde la versión anterior (el oficio 3253 de 2026). Y la opinión que se da sobre una respuesta ya no se pierde cuando otra conversación, u otra persona, usó la misma clave para registrarla: ahora la clave vale sólo para quien opina y por unos minutos, lo justo para que un reintento no cuente dos veces.
+
+- Herramientas: `buscar`, `buscar_dato_periodico`, `buscar_en_texto`, `buscar_instrumento`, `buscar_jurisprudencia`, `buscar_por_ancla`, `buscar_por_situacion`, `buscar_por_tema`, `listar_cobertura`, `obtener_criterios`, `preguntas_abiertas`, `registrar_impresion`, `ver_articulo`, `ver_cambios`, `ver_celda`, `ver_documento`
+- Skills: `empezar-aqui`, `resolver-un-caso`
+- Datos: sin manifiesto
+
 ## v0.3.133 · 2026-12-11
 
 Añade 5 documentos que el SII publicó desde la versión anterior (la circular 50 de 2026, la circular 51 de 2026, el oficio 3224 de 2026, el oficio 3243 de 2026 y la resolución 172 de 2026).
