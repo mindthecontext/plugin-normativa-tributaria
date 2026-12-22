@@ -4,6 +4,14 @@
 
 Qué cambia para quien usa este saber, versión por versión. Lo que corre de verdad el servicio lo dice su herramienta `ver_cambios`; esto es la copia del paquete.
 
+## v0.3.138 · 2026-12-22
+
+Las respuestas no cambian. Desde esta versión se cuenta qué herramientas usa cada persona y cuántos documentos completos abre, para dimensionar el servicio; no se guarda qué se consultó ni qué documento se abrió.
+
+- Herramientas: `buscar`, `buscar_dato_periodico`, `buscar_en_texto`, `buscar_instrumento`, `buscar_jurisprudencia`, `buscar_por_ancla`, `buscar_por_situacion`, `buscar_por_tema`, `listar_cobertura`, `obtener_criterios`, `preguntas_abiertas`, `registrar_impresion`, `ver_articulo`, `ver_cambios`, `ver_celda`, `ver_documento`
+- Skills: `empezar-aqui`, `resolver-un-caso`
+- Datos: sin manifiesto
+
 ## v0.3.137 · 2026-12-20
 
 Incorpora la corrección que el SII hizo al oficio 2750 de 2021 y el oficio 2381 de 2023 sin anunciarla: el texto que el saber cita de esos documentos es ahora el que el Servicio publica hoy.
