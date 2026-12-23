@@ -4,6 +4,14 @@
 
 Qué cambia para quien usa este saber, versión por versión. Lo que corre de verdad el servicio lo dice su herramienta `ver_cambios`; esto es la copia del paquete.
 
+## v0.3.140 · 2026-12-23
+
+Las respuestas no cambian. Quien usa el saber con créditos, sin contrato, tiene desde ahora un límite de documentos completos por día y por mes, aparte de los créditos: al alcanzarlo, las búsquedas siguen respondiendo y el aviso dice cuándo podrá abrir más. Hoy los créditos están activos sólo en el entorno de pruebas.
+
+- Herramientas: `buscar`, `buscar_dato_periodico`, `buscar_en_texto`, `buscar_instrumento`, `buscar_jurisprudencia`, `buscar_por_ancla`, `buscar_por_situacion`, `buscar_por_tema`, `listar_cobertura`, `obtener_criterios`, `preguntas_abiertas`, `registrar_impresion`, `ver_articulo`, `ver_cambios`, `ver_celda`, `ver_documento`
+- Skills: `empezar-aqui`, `resolver-un-caso`
+- Datos: sin manifiesto
+
 ## v0.3.139 · 2026-12-23
 
 Añade 5 documentos que el SII publicó desde la versión anterior (la resolución 176 de 2026, la resolución 177 de 2026, la resolución 178 de 2026, la resolución 179 de 2026 y la resolución 180 de 2026).
