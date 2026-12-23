@@ -4,6 +4,14 @@
 
 Qué cambia para quien usa este saber, versión por versión. Lo que corre de verdad el servicio lo dice su herramienta `ver_cambios`; esto es la copia del paquete.
 
+## v0.3.139 · 2026-12-23
+
+Añade 5 documentos que el SII publicó desde la versión anterior (la resolución 176 de 2026, la resolución 177 de 2026, la resolución 178 de 2026, la resolución 179 de 2026 y la resolución 180 de 2026).
+
+- Herramientas: `buscar`, `buscar_dato_periodico`, `buscar_en_texto`, `buscar_instrumento`, `buscar_jurisprudencia`, `buscar_por_ancla`, `buscar_por_situacion`, `buscar_por_tema`, `listar_cobertura`, `obtener_criterios`, `preguntas_abiertas`, `registrar_impresion`, `ver_articulo`, `ver_cambios`, `ver_celda`, `ver_documento`
+- Skills: `empezar-aqui`, `resolver-un-caso`
+- Datos: sin manifiesto
+
 ## v0.3.138 · 2026-12-22
 
 Las respuestas no cambian. Desde esta versión se cuenta qué herramientas usa cada persona y cuántos documentos completos abre, para dimensionar el servicio; no se guarda qué se consultó ni qué documento se abrió.
