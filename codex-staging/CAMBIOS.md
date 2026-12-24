@@ -4,6 +4,14 @@
 
 Qué cambia para quien usa este saber, versión por versión. Lo que corre de verdad el servicio lo dice su herramienta `ver_cambios`; esto es la copia del paquete.
 
+## v0.3.144 · 2026-12-24
+
+Las respuestas no cambian. Desde esta versión, quien conecta el saber sin tener un contrato ya no queda rechazado: entra con un plan gratuito de 25 créditos al mes, después de aceptar los términos de uso y autorizar el tratamiento de sus datos en la página de Mi Cuenta. A quien tiene acceso por el contrato de su organización no le cambia nada. Los términos, la política de privacidad y los límites del plan están en mindthecontext.ai.
+
+- Herramientas: `buscar`, `buscar_dato_periodico`, `buscar_en_texto`, `buscar_instrumento`, `buscar_jurisprudencia`, `buscar_por_ancla`, `buscar_por_situacion`, `buscar_por_tema`, `listar_cobertura`, `obtener_criterios`, `preguntas_abiertas`, `registrar_impresion`, `ver_articulo`, `ver_cambios`, `ver_celda`, `ver_documento`
+- Skills: `empezar-aqui`, `resolver-un-caso`
+- Datos: sin manifiesto
+
 ## v0.3.143 · 2026-12-24
 
 Al pedir ciertos artículos de la ley, el saber ahora advierte —antes del texto— cuándo lo que entrega quedó desactualizado por una reforma posterior o necesita una precisión, y cita la norma que lo cambió con la evidencia que lo respalda en el propio corpus. Siete artículos llevan ya ese aviso, entre ellos el artículo 2 de la Ley de Timbres y Estampillas, cuyas tasas servidas (0,166 % sin plazo, 0,033 % por mes, tope 0,4 %) son las anteriores al 1 de enero de 2016: la Ley 20.780 las reemplazó por el doble. El texto de la ley no se tocó; el aviso lo acompaña para que no se cite una tasa derogada como vigente.
