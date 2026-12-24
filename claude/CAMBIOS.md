@@ -4,6 +4,14 @@
 
 Qué cambia para quien usa este saber, versión por versión. Lo que corre de verdad el servicio lo dice su herramienta `ver_cambios`; esto es la copia del paquete.
 
+## v0.3.143 · 2026-12-24
+
+Al pedir ciertos artículos de la ley, el saber ahora advierte —antes del texto— cuándo lo que entrega quedó desactualizado por una reforma posterior o necesita una precisión, y cita la norma que lo cambió con la evidencia que lo respalda en el propio corpus. Siete artículos llevan ya ese aviso, entre ellos el artículo 2 de la Ley de Timbres y Estampillas, cuyas tasas servidas (0,166 % sin plazo, 0,033 % por mes, tope 0,4 %) son las anteriores al 1 de enero de 2016: la Ley 20.780 las reemplazó por el doble. El texto de la ley no se tocó; el aviso lo acompaña para que no se cite una tasa derogada como vigente.
+
+- Herramientas: `buscar`, `buscar_dato_periodico`, `buscar_en_texto`, `buscar_instrumento`, `buscar_jurisprudencia`, `buscar_por_ancla`, `buscar_por_situacion`, `buscar_por_tema`, `listar_cobertura`, `obtener_criterios`, `preguntas_abiertas`, `registrar_impresion`, `ver_articulo`, `ver_cambios`, `ver_celda`, `ver_documento`
+- Skills: `empezar-aqui`, `resolver-un-caso`
+- Datos: sin manifiesto
+
 ## v0.3.142 · 2026-12-24
 
 Añade 6 documentos que el SII publicó desde la versión anterior (la circular 53 de 2026, la circular 54 de 2026, la circular 55 de 2026, la resolución 181 de 2026, la resolución 182 de 2026 y la resolución 183 de 2026).
