@@ -4,6 +4,14 @@
 
 Qué cambia para quien usa este saber, versión por versión. Lo que corre de verdad el servicio lo dice su herramienta `ver_cambios`; esto es la copia del paquete.
 
+## v0.3.147 · 2026-12-25
+
+Los avisos que acompañan a las respuestas se presentan como avisos de MindTheContext y con su texto exacto, para que no se confundan con una comunicación del SII.
+
+- Herramientas: `buscar`, `buscar_dato_periodico`, `buscar_en_texto`, `buscar_instrumento`, `buscar_jurisprudencia`, `buscar_por_ancla`, `buscar_por_situacion`, `buscar_por_tema`, `listar_cobertura`, `obtener_criterios`, `preguntas_abiertas`, `registrar_impresion`, `ver_articulo`, `ver_cambios`, `ver_celda`, `ver_documento`
+- Skills: `empezar-aqui`, `resolver-un-caso`
+- Datos: sin manifiesto
+
 ## v0.3.146 · 2026-12-25
 
 El saber puede entregar avisos junto a sus respuestas a quien lo usa con el plan gratuito: por ejemplo, hasta cuándo dura un período sin límite de créditos. Hoy no hay ninguno cargado, así que nada cambia todavía para quien lo usa.
