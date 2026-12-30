@@ -4,6 +4,14 @@
 
 Qué cambia para quien usa este saber, versión por versión. Lo que corre de verdad el servicio lo dice su herramienta `ver_cambios`; esto es la copia del paquete.
 
+## v0.3.153 · 2026-12-30
+
+Cada aviso del articulado ahora dice en qué se apoya. Al pedir un artículo cuyo texto servido quedó atrás, junto al aviso aparece si el cambio ya lo instruyó el SII —hay una circular, resolución u oficio citable en el corpus— o si por ahora se apoya sólo en la ley o un decreto leídos en el Diario Oficial, cuando el SII todavía no emite la instrucción. Así quien lee no confunde una señal legislativa nuestra con el criterio del Servicio. Es una señal añadida; no cambió ningún texto de la ley ni ningún aviso existente.
+
+- Herramientas: `buscar`, `buscar_dato_periodico`, `buscar_en_texto`, `buscar_instrumento`, `buscar_jurisprudencia`, `buscar_por_ancla`, `buscar_por_situacion`, `buscar_por_tema`, `listar_cobertura`, `obtener_criterios`, `preguntas_abiertas`, `registrar_impresion`, `ver_articulo`, `ver_cambios`, `ver_celda`, `ver_documento`
+- Skills: `empezar-aqui`, `resolver-un-caso`
+- Datos: sin manifiesto
+
 ## v0.3.152 · 2026-12-30
 
 Corrige un caso en que, al pedir un numeral o inciso de un artículo, el saber lo marcaba como derogado porque otro numeral que comparte exactamente el mismo texto sí lo estaba. El ACN guarda juntos los numerales que comparten cuerpo, y la marca del Servicio se leía sobre todo el grupo en vez de sobre la parte pedida. Se notaba sobre todo en el artículo 56 de la Renta: su N° 1 está derogado y comparte el inciso 1° con el N° 2, el N° 3 —el crédito de primera categoría— y el N° 5, que rigen, y los cuatro salían marcados como derogados. Ahora la marca es de la parte servida: sólo se avisa de la que el Servicio marca a ella. No cambió el texto de la ley ni ningún dato.
