@@ -4,6 +4,22 @@
 
 Qué cambia para quien usa este saber, versión por versión. Lo que corre de verdad el servicio lo dice su herramienta `ver_cambios`; esto es la copia del paquete.
 
+## v0.3.156 · 2026-12-30
+
+El conector ahora ofrece su propio skill por MCP (skills-over-MCP): quien usa Normativa Tributaria como conector —sin instalar el plugin— recibe el skill «empezar-aqui», que orienta sobre qué puede pedirle al saber. Es el primero; los demás llegan en versiones siguientes. Para quien ya usa el plugin no cambia nada: ese skill ya le llegaba con el plugin.
+
+- Herramientas: `buscar`, `buscar_dato_periodico`, `buscar_en_texto`, `buscar_instrumento`, `buscar_jurisprudencia`, `buscar_por_ancla`, `buscar_por_situacion`, `buscar_por_tema`, `listar_cobertura`, `obtener_criterios`, `preguntas_abiertas`, `registrar_impresion`, `ver_articulo`, `ver_cambios`, `ver_celda`, `ver_documento`
+- Skills: `empezar-aqui`, `resolver-un-caso`
+- Datos: sin manifiesto
+
+## v0.3.155 · 2026-12-30
+
+No llegó a publicarse. Se etiquetó para llevar el skill del conector a staging, pero el empaquetado dejaba el skill fuera de la imagen y el despliegue falló; ninguna instancia sirvió esta versión. Su contenido se publica, ya corregido, en la 0.3.156.
+
+- Herramientas: `buscar`, `buscar_dato_periodico`, `buscar_en_texto`, `buscar_instrumento`, `buscar_jurisprudencia`, `buscar_por_ancla`, `buscar_por_situacion`, `buscar_por_tema`, `listar_cobertura`, `obtener_criterios`, `preguntas_abiertas`, `registrar_impresion`, `ver_articulo`, `ver_cambios`, `ver_celda`, `ver_documento`
+- Skills: `empezar-aqui`, `resolver-un-caso`
+- Datos: sin manifiesto
+
 ## v0.3.154 · 2026-12-30
 
 Para ciertos artículos, el ACN del SII entrega los datos correctos del título pero el cuerpo de OTRO artículo. Ahora el saber lo detecta y lo avisa antes del texto: dice que el cuerpo servido abre con otro artículo y que no se cite como el pedido. Son tres casos hoy —el artículo 1 del IVA (sirve el texto del artículo 2), el crédito del N° 5 del artículo 54 de la Renta (sirve el 56) y el inciso 7 del artículo 88 del Código Tributario (abre con el 87)—, confirmados contra el ACN en vivo. Para el artículo 1 del IVA, además, se cita su texto real —una sola frase— tomado del Diario Oficial/LeyChile, porque el ACN no lo publica. El aviso se computa al servir y se retira solo si el SII corrige el texto. No cambió ningún dato de la ley.

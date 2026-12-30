@@ -1,4 +1,5 @@
 ---
+name: empezar-aqui
 description: Orienta a quien acaba de instalar Normativa Tributaria y no sabe qué pedirle — «¿qué puedes hacer?», «¿qué sabes de impuestos?», «¿por dónde empiezo?», «ayuda». Presenta qué resuelve este saber, con la cobertura consultada en vivo, y dice desde el principio lo que NO cubre y lo que no está verificado.
 ---
 
