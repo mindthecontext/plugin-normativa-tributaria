@@ -4,6 +4,14 @@
 
 Qué cambia para quien usa este saber, versión por versión. Lo que corre de verdad el servicio lo dice su herramienta `ver_cambios`; esto es la copia del paquete.
 
+## v0.3.150 · 2026-12-30
+
+Al pedir ciertos artículos de la ley, el saber ahora advierte —antes del texto— qué cambia el 1 de enero de 2027 y cuándo lo que entrega ya quedó atrás. Añade avisos en 10 artículos: entre lo que cambia en enero están el impuesto a la venta de acciones con presencia bursátil (artículo 107) y la restitución del crédito de primera categoría (artículos 14, 38 bis, 56, 63 y 74), más el reajuste de los mínimos de la Ley de Timbres. Corrige además dos avisos anteriores: el de las tasas de Timbres (artículo 2) y el del artículo 121 del Código Tributario, cuya regla de transición cambió con las Leyes 21.806 y 21.850. El texto de la ley no se tocó.
+
+- Herramientas: `buscar`, `buscar_dato_periodico`, `buscar_en_texto`, `buscar_instrumento`, `buscar_jurisprudencia`, `buscar_por_ancla`, `buscar_por_situacion`, `buscar_por_tema`, `listar_cobertura`, `obtener_criterios`, `preguntas_abiertas`, `registrar_impresion`, `ver_articulo`, `ver_cambios`, `ver_celda`, `ver_documento`
+- Skills: `empezar-aqui`, `resolver-un-caso`
+- Datos: sin manifiesto
+
 ## v0.3.149 · 2026-12-30
 
 Añade 9 documentos que el SII publicó desde la versión anterior.
