@@ -4,6 +4,14 @@
 
 Qué cambia para quien usa este saber, versión por versión. Lo que corre de verdad el servicio lo dice su herramienta `ver_cambios`; esto es la copia del paquete.
 
+## v0.3.152 · 2026-12-30
+
+Corrige un caso en que, al pedir un numeral o inciso de un artículo, el saber lo marcaba como derogado porque otro numeral que comparte exactamente el mismo texto sí lo estaba. El ACN guarda juntos los numerales que comparten cuerpo, y la marca del Servicio se leía sobre todo el grupo en vez de sobre la parte pedida. Se notaba sobre todo en el artículo 56 de la Renta: su N° 1 está derogado y comparte el inciso 1° con el N° 2, el N° 3 —el crédito de primera categoría— y el N° 5, que rigen, y los cuatro salían marcados como derogados. Ahora la marca es de la parte servida: sólo se avisa de la que el Servicio marca a ella. No cambió el texto de la ley ni ningún dato.
+
+- Herramientas: `buscar`, `buscar_dato_periodico`, `buscar_en_texto`, `buscar_instrumento`, `buscar_jurisprudencia`, `buscar_por_ancla`, `buscar_por_situacion`, `buscar_por_tema`, `listar_cobertura`, `obtener_criterios`, `preguntas_abiertas`, `registrar_impresion`, `ver_articulo`, `ver_cambios`, `ver_celda`, `ver_documento`
+- Skills: `empezar-aqui`, `resolver-un-caso`
+- Datos: sin manifiesto
+
 ## v0.3.151 · 2026-12-30
 
 Añade avisos en más artículos cuyo texto servido quedó atrás, cada uno con respaldo oficial. Un grupo se apoya en documentos del SII que ya están en el saber (circulares y resoluciones sobre el IVA, el Código Tributario y la Renta). Otro grupo se apoya sólo en la ley o el decreto, leídos en el Diario Oficial, cuando el SII todavía no instruye el cambio: los tramos del precio del cobre de la renta presunta minera, que un decreto reajusta cada año, y varios artículos del Código Tributario que la Ley 20.322 —la que creó los Tribunales Tributarios y Aduaneros— derogó y el texto servido aún trae. En cada aviso se dice de dónde viene el respaldo. El texto de la ley no se tocó.
