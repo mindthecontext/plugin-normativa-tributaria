@@ -4,6 +4,14 @@
 
 Qué cambia para quien usa este saber, versión por versión. Lo que corre de verdad el servicio lo dice su herramienta `ver_cambios`; esto es la copia del paquete.
 
+## v0.3.154 · 2026-12-30
+
+Para ciertos artículos, el ACN del SII entrega los datos correctos del título pero el cuerpo de OTRO artículo. Ahora el saber lo detecta y lo avisa antes del texto: dice que el cuerpo servido abre con otro artículo y que no se cite como el pedido. Son tres casos hoy —el artículo 1 del IVA (sirve el texto del artículo 2), el crédito del N° 5 del artículo 54 de la Renta (sirve el 56) y el inciso 7 del artículo 88 del Código Tributario (abre con el 87)—, confirmados contra el ACN en vivo. Para el artículo 1 del IVA, además, se cita su texto real —una sola frase— tomado del Diario Oficial/LeyChile, porque el ACN no lo publica. El aviso se computa al servir y se retira solo si el SII corrige el texto. No cambió ningún dato de la ley.
+
+- Herramientas: `buscar`, `buscar_dato_periodico`, `buscar_en_texto`, `buscar_instrumento`, `buscar_jurisprudencia`, `buscar_por_ancla`, `buscar_por_situacion`, `buscar_por_tema`, `listar_cobertura`, `obtener_criterios`, `preguntas_abiertas`, `registrar_impresion`, `ver_articulo`, `ver_cambios`, `ver_celda`, `ver_documento`
+- Skills: `empezar-aqui`, `resolver-un-caso`
+- Datos: sin manifiesto
+
 ## v0.3.153 · 2026-12-30
 
 Cada aviso del articulado ahora dice en qué se apoya. Al pedir un artículo cuyo texto servido quedó atrás, junto al aviso aparece si el cambio ya lo instruyó el SII —hay una circular, resolución u oficio citable en el corpus— o si por ahora se apoya sólo en la ley o un decreto leídos en el Diario Oficial, cuando el SII todavía no emite la instrucción. Así quien lee no confunde una señal legislativa nuestra con el criterio del Servicio. Es una señal añadida; no cambió ningún texto de la ley ni ningún aviso existente.
