@@ -4,6 +4,14 @@
 
 Qué cambia para quien usa este saber, versión por versión. Lo que corre de verdad el servicio lo dice su herramienta `ver_cambios`; esto es la copia del paquete.
 
+## v0.3.157 · 2027-01-01
+
+Añade 2 documentos que el SII publicó desde la versión anterior (la resolución 195 de 2026 y la resolución 196 de 2026).
+
+- Herramientas: `buscar`, `buscar_dato_periodico`, `buscar_en_texto`, `buscar_instrumento`, `buscar_jurisprudencia`, `buscar_por_ancla`, `buscar_por_situacion`, `buscar_por_tema`, `listar_cobertura`, `obtener_criterios`, `preguntas_abiertas`, `registrar_impresion`, `ver_articulo`, `ver_cambios`, `ver_celda`, `ver_documento`
+- Skills: `empezar-aqui`, `resolver-un-caso`
+- Datos: sin manifiesto
+
 ## v0.3.156 · 2026-12-30
 
 El conector ahora ofrece su propio skill por MCP (skills-over-MCP): quien usa Normativa Tributaria como conector —sin instalar el plugin— recibe el skill «empezar-aqui», que orienta sobre qué puede pedirle al saber. Es el primero; los demás llegan en versiones siguientes. Para quien ya usa el plugin no cambia nada: ese skill ya le llegaba con el plugin.
